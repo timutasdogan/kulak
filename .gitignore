@@ -1,0 +1,19 @@
+# Build output
+.build/
+build/
+*.o
+*.dSYM/
+
+# Vendored whisper.cpp: fetched by Scripts/bootstrap_whisper.sh, not source we own.
+vendor/
+
+# Generated headers copied out of vendor/ at bootstrap time
+Sources/CWhisper/include/*.h
+
+# Test fixture audio: ~36 MB of FLEURS clips, rebuilt by Scripts/build_fixtures.py.
+# The manifest (references + timings) IS tracked, since that is the ground truth.
+Tests/KulakCoreTests/Fixtures/audio/
+
+.DS_Store
+
+.build-*/

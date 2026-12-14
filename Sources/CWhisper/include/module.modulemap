@@ -1,0 +1,9 @@
+module CWhisper {
+    header "whisper.h"
+    header "ggml.h"
+    header "ggml-cpu.h"
+    header "ggml-backend.h"
+    header "ggml-alloc.h"
+    header "ggml-metal.h"
+    export *
+}

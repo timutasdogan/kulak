@@ -1,0 +1,387 @@
+{
+  "clips": [
+    {
+      "name": "fleurs_tr_00",
+      "lang": "tr",
+      "file": "audio/fleurs_tr_00.wav",
+      "reference": "Teknoloji, çözümü sanal bir tur sunarak getirir. Öğrenciler müzedeki yapıları inceleyebilir, bir akvaryumu ziyaret edebilir veya sınıfta otururken güzel sanat eserlerinin büyüsüne kapılabilir.",
+      "duration": 16.8,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_tr_01",
+      "lang": "tr",
+      "file": "audio/fleurs_tr_01.wav",
+      "reference": "Japonlar en büyüğü Honshu olan 7.000 civarında adaya sahiptir ki bu durum, Japonya'yı yeryüzünün en büyük 7. adası yapıyor!",
+      "duration": 15.18,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_tr_02",
+      "lang": "tr",
+      "file": "audio/fleurs_tr_02.wav",
+      "reference": "Sonra, Lakkha Singh bhajans'ın söylenmesinde liderliği ele aldı.",
+      "duration": 9.06,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_tr_03",
+      "lang": "tr",
+      "file": "audio/fleurs_tr_03.wav",
+      "reference": "Bir alt kültürü ayrı olarak belirleyen nitelikler dilsel, estetik, dini, politik, cinsel, coğrafi veya çeşitli faktörlerin bir kombinasyonu olabilir.",
+      "duration": 16.44,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_tr_04",
+      "lang": "tr",
+      "file": "audio/fleurs_tr_04.wav",
+      "reference": "Bazı eyerler, özellikle de İngiliz eyerleri, düşmekte olan bir binicinin geriye çekmesiyle üzengi derisinin eyerden düşmesine izin veren güvenlik çubukları bulunur.",
+      "duration": 15.3,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_tr_05",
+      "lang": "tr",
+      "file": "audio/fleurs_tr_05.wav",
+      "reference": "11 dörtlük ve 2 altılık vurarak sadece 41 topta 70 run ile Robin Uthappa atışta en yüksek skoru elde etmiştir.",
+      "duration": 10.68,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_tr_06",
+      "lang": "tr",
+      "file": "audio/fleurs_tr_06.wav",
+      "reference": "Başlıca yerel birası 'Number One'dır. Çok karmaşık bir bira olmasa da hoş ve ferahlatıcıdır. Diğer yerel birasının adı da \"Manta\"dır.",
+      "duration": 15.42,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_tr_07",
+      "lang": "tr",
+      "file": "audio/fleurs_tr_07.wav",
+      "reference": "Buzlanmış ve karlı yollarda sürtünme oldukça düşüktür ve kuru asfalt üzerindeymiş gibi araç sürmeniz mümkün değildir.",
+      "duration": 12.12,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_tr_08",
+      "lang": "tr",
+      "file": "audio/fleurs_tr_08.wav",
+      "reference": "Kız kardeşimi ve arkadaşını kaybettim. Yolda, insanların üzerlerinden atlayıp itip kaktığı tekerlekli sandalyeli iki engelli vardı.\" dedi Armand Versace.",
+      "duration": 15.36,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_tr_09",
+      "lang": "tr",
+      "file": "audio/fleurs_tr_09.wav",
+      "reference": "Başlıca yerel birası 'Number One'dır. Çok karmaşık bir bira olmasa da hoş ve ferahlatıcıdır. Diğer yerel birasının adı da \"Manta\"dır.",
+      "duration": 15.36,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_tr_10",
+      "lang": "tr",
+      "file": "audio/fleurs_tr_10.wav",
+      "reference": "İleri sürülen fikirler, başka yerlerdeki daha ayrıntılı bilgilere nazaran çoğunlukla üstünkörü, genel ve fazla basitleştirilmiştir.",
+      "duration": 14.34,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_tr_11",
+      "lang": "tr",
+      "file": "audio/fleurs_tr_11.wav",
+      "reference": "En eleştirel kitle genelde öğrenciler olduğundan blog yazarları eleştiriden kaçınmak için yazısını geliştirmeye çalışır.",
+      "duration": 10.56,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_de_00",
+      "lang": "de",
+      "file": "audio/fleurs_de_00.wav",
+      "reference": "Ihr erstes war der Slalom, bei dem sie in ihrem ersten Lauf ein „Did not Finish“ erhielt. 36 der 116 Teilnehmer erzielten in diesem Rennen das gleiche Ergebnis.",
+      "duration": 12.96,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_de_01",
+      "lang": "de",
+      "file": "audio/fleurs_de_01.wav",
+      "reference": "Laut Polizei wird der Fahrer des Fahrzeugs, das den Fotografen angefahren hat, wahrscheinlich nicht angeklagt werden.",
+      "duration": 11.34,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_de_02",
+      "lang": "de",
+      "file": "audio/fleurs_de_02.wav",
+      "reference": "Der Amazonas ist auch der breiteste Fluss der Erde, teilweise bis zu sechs Meilen breit.",
+      "duration": 9.0,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_de_03",
+      "lang": "de",
+      "file": "audio/fleurs_de_03.wav",
+      "reference": "Die Wissenschaft weist nun darauf hin, dass diese massive Kohlenstoffwirtschaft die Biosphäre aus einem ihrer stabilen Zustände, der die menschliche Evolution in den letzten zwei Millionen Jahren getragen hat, herausgebracht hat.",
+      "duration": 12.36,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_de_04",
+      "lang": "de",
+      "file": "audio/fleurs_de_04.wav",
+      "reference": "Ein Kurs deckt alle hier diskutierten Probleme in der Regel viel detaillierter ab, normalerweise in Kombination mit praktischer Erfahrung.",
+      "duration": 15.48,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_de_05",
+      "lang": "de",
+      "file": "audio/fleurs_de_05.wav",
+      "reference": "Handgefertigte Produkte könnten als „antik“ bezeichnet werden, obwohl sie jünger als ähnliche Erzeugnisse aus Massenproduktion sind.",
+      "duration": 6.66,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_de_06",
+      "lang": "de",
+      "file": "audio/fleurs_de_06.wav",
+      "reference": "Das erschien mir nicht sinnvoll; es war ganz gewiss nicht fair.",
+      "duration": 5.4,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_de_07",
+      "lang": "de",
+      "file": "audio/fleurs_de_07.wav",
+      "reference": "Die lokalen Behörden ermahnen die Einwohner in der Nähe der Anlage dazu, sich innerhalb von Gebäuden aufzuhaltem, Klimaanlagen auszuschalten und kein Leitungswasser zu trinken.",
+      "duration": 9.42,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_de_08",
+      "lang": "de",
+      "file": "audio/fleurs_de_08.wav",
+      "reference": "Auf vereisten und verschneiten Straßen ist die Haftung gering und man kann nicht fahren, als befinde man sich auf nacktem Asphalt.",
+      "duration": 14.04,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_de_09",
+      "lang": "de",
+      "file": "audio/fleurs_de_09.wav",
+      "reference": "Drei weitere Bomben detonierten binnen zwei Stunden unweit von Regierungsgebäuden.",
+      "duration": 5.4,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_de_10",
+      "lang": "de",
+      "file": "audio/fleurs_de_10.wav",
+      "reference": "Seine Allmacht beherrschte jeden, vom König bis zum einfachen Bürger.",
+      "duration": 7.56,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_de_11",
+      "lang": "de",
+      "file": "audio/fleurs_de_11.wav",
+      "reference": "Die breiten Boulevards, verglasten Gebäude und modernen Einkaufszentren sind geprägt von klassischen roten Ziegeldächern, dem Markt aus dem 18. Jahrhundert sowie alten Moscheen und Kirchen, obwohl die Stadt eher eine Atmosphäre des mediterranen Europas ausstrahlt als die der traditionellen Türkei.",
+      "duration": 16.32,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_en_00",
+      "lang": "en",
+      "file": "audio/fleurs_en_00.wav",
+      "reference": "When you call someone who is thousands of miles away, you are using a satellite.",
+      "duration": 6.54,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_en_01",
+      "lang": "en",
+      "file": "audio/fleurs_en_01.wav",
+      "reference": "Now widely available throughout the archipelago, Javanese cuisine features an array of simply seasoned dishes, the predominant flavorings the Javanese favor being peanuts, chillies, sugar (especially Javanese coconut sugar) and various aromatic spices.",
+      "duration": 16.38,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_en_02",
+      "lang": "en",
+      "file": "audio/fleurs_en_02.wav",
+      "reference": "The U.N. also hopes to finalize a fund to help countries affected by global warming to cope with the impacts.",
+      "duration": 7.92,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_en_03",
+      "lang": "en",
+      "file": "audio/fleurs_en_03.wav",
+      "reference": "Then, Lakkha Singh took the lead in singing the bhajans.",
+      "duration": 4.14,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_en_04",
+      "lang": "en",
+      "file": "audio/fleurs_en_04.wav",
+      "reference": "The major religion in Moldova is Orthodox Christian.",
+      "duration": 4.92,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_en_05",
+      "lang": "en",
+      "file": "audio/fleurs_en_05.wav",
+      "reference": "The East African Islands are in the Indian Ocean off the eastern coast of Africa.",
+      "duration": 4.44,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_en_06",
+      "lang": "en",
+      "file": "audio/fleurs_en_06.wav",
+      "reference": "Some festivals have special camping areas for families with young children.",
+      "duration": 6.84,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_en_07",
+      "lang": "en",
+      "file": "audio/fleurs_en_07.wav",
+      "reference": "The Tibetan Buddhism is based on the teachings of Buddha, but were extended by the mahayana path of love and by a lot of techniques from Indian Yoga.",
+      "duration": 10.02,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_en_08",
+      "lang": "en",
+      "file": "audio/fleurs_en_08.wav",
+      "reference": "Pronunciation is relatively easy in Italian since most words are pronounced exactly how they are written",
+      "duration": 9.32,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_en_09",
+      "lang": "en",
+      "file": "audio/fleurs_en_09.wav",
+      "reference": "In this dynamic transport shuttle everyone is somehow connected with, and supporting, a transport system based on private cars.",
+      "duration": 9.48,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_en_10",
+      "lang": "en",
+      "file": "audio/fleurs_en_10.wav",
+      "reference": "As soon as you get out of the current, swimming back is no more difficult than normally.",
+      "duration": 7.32,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    },
+    {
+      "name": "fleurs_en_11",
+      "lang": "en",
+      "file": "audio/fleurs_en_11.wav",
+      "reference": "Local authorities are warning residents in the vicinity of the plant to stay indoors, turn off air-conditioners and not to drink tap water.",
+      "duration": 8.16,
+      "source": "google/fleurs validation (CC-BY-4.0)"
+    }
+  ],
+  "meeting": {
+    "file": "audio/meeting_multilingual.wav",
+    "duration": 152.12,
+    "turns": [
+      {
+        "start": 0.8,
+        "end": 17.6,
+        "lang": "tr",
+        "reference": "Teknoloji, çözümü sanal bir tur sunarak getirir. Öğrenciler müzedeki yapıları inceleyebilir, bir akvaryumu ziyaret edebilir veya sınıfta otururken güzel sanat eserlerinin büyüsüne kapılabilir.",
+        "clip": "fleurs_tr_00"
+      },
+      {
+        "start": 18.7,
+        "end": 31.66,
+        "lang": "de",
+        "reference": "Ihr erstes war der Slalom, bei dem sie in ihrem ersten Lauf ein „Did not Finish“ erhielt. 36 der 116 Teilnehmer erzielten in diesem Rennen das gleiche Ergebnis.",
+        "clip": "fleurs_de_00"
+      },
+      {
+        "start": 32.76,
+        "end": 39.3,
+        "lang": "en",
+        "reference": "When you call someone who is thousands of miles away, you are using a satellite.",
+        "clip": "fleurs_en_00"
+      },
+      {
+        "start": 40.4,
+        "end": 55.58,
+        "lang": "tr",
+        "reference": "Japonlar en büyüğü Honshu olan 7.000 civarında adaya sahiptir ki bu durum, Japonya'yı yeryüzünün en büyük 7. adası yapıyor!",
+        "clip": "fleurs_tr_01"
+      },
+      {
+        "start": 56.68,
+        "end": 68.02,
+        "lang": "de",
+        "reference": "Laut Polizei wird der Fahrer des Fahrzeugs, das den Fotografen angefahren hat, wahrscheinlich nicht angeklagt werden.",
+        "clip": "fleurs_de_01"
+      },
+      {
+        "start": 69.12,
+        "end": 85.5,
+        "lang": "en",
+        "reference": "Now widely available throughout the archipelago, Javanese cuisine features an array of simply seasoned dishes, the predominant flavorings the Javanese favor being peanuts, chillies, sugar (especially Javanese coconut sugar) and various aromatic spices.",
+        "clip": "fleurs_en_01"
+      },
+      {
+        "start": 86.6,
+        "end": 95.66,
+        "lang": "tr",
+        "reference": "Sonra, Lakkha Singh bhajans'ın söylenmesinde liderliği ele aldı.",
+        "clip": "fleurs_tr_02"
+      },
+      {
+        "start": 96.76,
+        "end": 105.76,
+        "lang": "de",
+        "reference": "Der Amazonas ist auch der breiteste Fluss der Erde, teilweise bis zu sechs Meilen breit.",
+        "clip": "fleurs_de_02"
+      },
+      {
+        "start": 106.86,
+        "end": 114.78,
+        "lang": "en",
+        "reference": "The U.N. also hopes to finalize a fund to help countries affected by global warming to cope with the impacts.",
+        "clip": "fleurs_en_02"
+      },
+      {
+        "start": 115.88,
+        "end": 132.32,
+        "lang": "tr",
+        "reference": "Bir alt kültürü ayrı olarak belirleyen nitelikler dilsel, estetik, dini, politik, cinsel, coğrafi veya çeşitli faktörlerin bir kombinasyonu olabilir.",
+        "clip": "fleurs_tr_03"
+      },
+      {
+        "start": 133.42,
+        "end": 145.78,
+        "lang": "de",
+        "reference": "Die Wissenschaft weist nun darauf hin, dass diese massive Kohlenstoffwirtschaft die Biosphäre aus einem ihrer stabilen Zustände, der die menschliche Evolution in den letzten zwei Millionen Jahren getragen hat, herausgebracht hat.",
+        "clip": "fleurs_de_03"
+      },
+      {
+        "start": 146.88,
+        "end": 151.02,
+        "lang": "en",
+        "reference": "Then, Lakkha Singh took the lead in singing the bhajans.",
+        "clip": "fleurs_en_03"
+      }
+    ]
+  },
+  "notes": {
+    "fleurs": "Read speech from google/fleurs validation split, CC-BY-4.0. Cleaner than a real video call, so WER here is a floor, not a promise.",
+    "meeting": "Concatenation of FLEURS clips with 1.1s gaps. Tests segmentation, timestamp drift and language switching, not acoustic realism.",
+    "negatives": "silence_20s and roomtone_15s must produce ZERO segments. Whisper is known to emit subtitle boilerplate on silence."
+  }
+}
